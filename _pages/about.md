@@ -131,6 +131,8 @@ Xiuqiang He（何秀强） is now a Distinguished Professor at [the School of Ar
 
 <h1 id="-publications"><i class="fas fa-book sec-icon"></i>Publications</h1>
 **Year 2027**
+- ***Optimizing Feature Precision for Deep Recommendation Models***, ACM Transactions on Information Systems, **TOIS 2027**
+- ***Looking Farther with Confidence: Uncertainty-Guided Future Learning for Sequential Recommendation***, Ziqiang Cui, Xing Tang, Peiyang Liu, Xiaokun Zhang, Shiwei Li, ***Xiuqiang He***, Chen Ma, ACM Transactions on Information Systems, **TOIS 2027**, <a href="https://arxiv.org/abs/2605.28493" title="arXiv" aria-label="arXiv"><i class="fas fa-external-link-alt"></i></a>
 - ***When Memory Takes Gradients: Collaborative Vector Memory for Agentic Recommender Systems***, Hanchong Chen, Xing Tang, Lingjie Li, Xiongfeng Shan, ***Xiuqiang He***, in Proceedings of the 41st AAAI Conference on Artificial Intelligence, **AAAI 2027**
 - ***Beyond History: Preference-Centric Personalized Large Language Models via Stable Preference Distillation***, Yuhao Wu, Xing Tang, Dugang Liu, ***Xiuqiang He***, Zhong Ming, in Proceedings of the 41st AAAI Conference on Artificial Intelligence, **AAAI 2027**
 - ***MMCTR-Bench: A Comprehensive and Diagnostic Benchmark for Multimodal Click-Through Rate Prediction***, Kailiang Hao, Chaohua Yang, Xiongda Chen, Jintao Huang, Yonglin Wei, Dugang Liu, Xing Tang, ***Xiuqiang He***, Zhong Ming, in Proceedings of the 33rd ACM SIGKDD Conference on Knowledge Discovery and Data Mining (Datasets and Benchmarks Track), **KDD 2027**
