@@ -139,6 +139,8 @@ Xiuqiang He（何秀强） is now a Distinguished Professor at [the School of Ar
 - ***MLBCP: Multi-Layer Bias Cascade Purification for Popularity Bias Mitigation in Large-Scale Recommendations***, in Proceedings of the 20th ACM International Conference on Web Search and Data Mining, **WSDM 2027**
 - ***Hierarchical Differentiated Cross-scenario Sharing for Data-sparse Multi-scenario Recommendation***, in Proceedings of the 20th ACM International Conference on Web Search and Data Mining, **WSDM 2027**
 - ***CFIM: Conditional Feature Importance Modeling for Multi-Scenario Multi-Task Recommendation***, in Proceedings of the 20th ACM International Conference on Web Search and Data Mining, **WSDM 2027**
+- ***Optimizing Feature Precision for Deep Recommendation Models***, Shiwei Li, et al., ACM Transactions on Information Systems, **TOIS 2027**
+- ***Looking Farther with Confidence: Uncertainty-Guided Future Learning for Sequential Recommendation***, Ziqiang Cui, Xing Tang, Peiyang Liu, Xiaokun Zhang, Shiwei Li, ***Xiuqiang He***, Chen Ma, ACM Transactions on Information Systems, **TOIS 2027**, <a href="https://arxiv.org/abs/2605.28493" title="arXiv" aria-label="arXiv"><i class="fas fa-external-link-alt"></i></a>
 
 **Year 2026**
 - ***Retrieve-then-Adapt: Test-Time Retrieval-Augmentation for Sequential Recommendation***, Xing Tang, Jingyang Bin, Ziqiang Cui, Xiaokun Zhang, Fuyuan Lyu, Jingyan Jiang, Dugang Liu, Chen Ma, Ruiming Tang and ***Xiuqiang He***, in Proceedings of the 35th ACM International Conference on Information and Knowledge Management, **CIKM 2026**, <a href="https://arxiv.org/abs/2604.05379" title="arXiv" aria-label="arXiv"><i class="fas fa-external-link-alt"></i></a>
