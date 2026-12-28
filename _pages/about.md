@@ -320,8 +320,8 @@ Full paper list available at [My Google Scholar](https://scholar.google.com/cita
 -  ***[Dr. Shiwei Li](https://leopold1423.github.io/)*** (Huazhong University of Science and Technology)
 
 <h1 id="-services"><i class="fas fa-clipboard-check sec-icon"></i>Services</h1>
-- PC member of ECMLPKDD 2025,KDD ADS 2025,SIGIR 2025,NeurIPS 2025,WWW 2026,ICLR 2026
-- SPC/AC of IJCAI 2025,MM2025
+- PC member of ICML 2027, ICLR 2027, SIGIR-AP 2026 (senior PC), WWW 2026, WWW 2026 Industry Track, ICLR 2026 (reviewer), NeurIPS 2025, SIGIR 2025, KDD 2025 ADS Track, ECMLPKDD 2025
+- SPC/AC of SIGIR 2027, ACM MM 2027, IJCAI 2027, WWW 2027, MM 2026, SIGIR 2026, IJCAI 2025, MM 2025
 - Co-Program Chair of [ICMLCA 2025](https://www.icmlca.org/)
 - Member of the CCIR Committee (中国中文信息学会信息检索专委会委员), since 2025.08
 
